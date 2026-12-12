@@ -39,6 +39,26 @@ function initNavClose() {
   });
 }
 
+function initLottieAnimations() {
+  const animationData = window.NXBLottieAnimations;
+  if (!window.lottie || !animationData) return;
+
+  document.querySelectorAll("[data-lottie]").forEach((container) => {
+    const name = container.dataset.lottie;
+    if (!animationData[name]) return;
+
+    window.lottie.loadAnimation({
+      container,
+      renderer: "svg",
+      loop: true,
+      autoplay: true,
+      animationData: animationData[name],
+      rendererSettings: {
+        preserveAspectRatio: "xMidYMid meet"
+      }
+    });
+  });
+}
 function initConsultForm() {
   const form = document.getElementById("consultForm");
   const status = document.getElementById("formStatus");
@@ -259,6 +279,7 @@ window.addEventListener("resize", syncActiveNav, { passive: true });
 syncHeader();
 syncActiveNav();
 initNavClose();
+initLottieAnimations();
 initConsultForm();
 initMessengerChat();
 initScrollReveal();

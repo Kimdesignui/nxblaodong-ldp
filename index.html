@@ -12,24 +12,23 @@
   <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
   <link rel="icon" href="https://images.nxblaodong.com.vn/avatar/image-20221214111957476.svg" type="image/svg+xml">
   <link rel="stylesheet" href="assets/css/styles.css">
-  <script type="module" src="https://unpkg.com/@dotlottie/player-component@2.7.12/dist/dotlottie-player.mjs"></script>
+
 </head>
 <body>
   <header class="topbar">
     <nav class="container-xl nav-shell navbar navbar-expand-lg" aria-label="Điều hướng chính">
       <a class="navbar-brand brand" href="#top" aria-label="Nhà xuất bản Lao Động">
-        <img src="https://images.nxblaodong.com.vn/avatar/image-20221214111957476.svg" alt="Logo Nhà xuất bản Lao Động">
+        <img src="https://images.nxblaodong.com.vn/Avatar/image-20260911080549630.svg" alt="Logo Nhà xuất bản Lao Động">
       </a>
       <button class="navbar-toggler menu-toggle" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Mở menu">
         <span class="navbar-toggler-icon"></span>
       </button>
       <div class="collapse navbar-collapse" id="mainNav">
         <ul class="navbar-nav mx-auto mb-3 mb-lg-0">
-          <li class="nav-item"><a class="nav-link active" href="#hero">Trang đầu</a></li>
+          <li class="nav-item"><a class="nav-link active" href="#hero">Giới thiệu</a></li>
           <li class="nav-item"><a class="nav-link" href="#enterprise">Cấp phép xuất bản</a></li>
           <li class="nav-item"><a class="nav-link" href="#manuscript">Tự xuất bản sách</a></li>
           <li class="nav-item"><a class="nav-link" href="#digital-publishing">Ấn phẩm điện tử</a></li>
-          <li class="nav-item"><a class="nav-link" href="#contact">Đăng ký tư vấn</a></li>
         </ul>
         <a class="btn btn-primary nav-cta" href="#contact">Đăng ký tư vấn</a>
       </div>
@@ -116,35 +115,35 @@
         </div>
         <div class="manuscript-grid">
           <article class="manuscript-step glass-surface">
-            <div class="manuscript-lottie" aria-hidden="true"><dotlottie-player src="assets/lottie/agreement.lottie" background="transparent" speed="1" loop autoplay></dotlottie-player></div>
+            <div class="manuscript-lottie" data-lottie="agreement" aria-hidden="true"></div>
             <div class="manuscript-step-body">
               <h3>Tư vấn thủ tục xuất bản</h3>
               <p>Định hướng hồ sơ, quy trình cấp phép rõ ràng và phù hợp với nội dung.</p>
             </div>
           </article>
           <article class="manuscript-step glass-surface">
-            <div class="manuscript-lottie" aria-hidden="true"><dotlottie-player src="assets/lottie/support.lottie" background="transparent" speed="1" loop autoplay></dotlottie-player></div>
+            <div class="manuscript-lottie" data-lottie="support" aria-hidden="true"></div>
             <div class="manuscript-step-body">
               <h3>Tự xuất bản cuốn sách của riêng bạn</h3>
               <p>Biên tập, dàn trang, thiết kế bìa, vẽ minh họa.</p>
             </div>
           </article>
           <article class="manuscript-step glass-surface">
-            <div class="manuscript-lottie" aria-hidden="true"><dotlottie-player src="assets/lottie/deal.lottie" background="transparent" speed="1" loop autoplay></dotlottie-player></div>
+            <div class="manuscript-lottie" data-lottie="deal" aria-hidden="true"></div>
             <div class="manuscript-step-body">
               <h3>In ấn chuyên nghiệp</h3>
               <p>Phương án in phù hợp với mọi nhu cầu.</p>
             </div>
           </article>
           <article class="manuscript-step glass-surface">
-            <div class="manuscript-lottie" aria-hidden="true"><dotlottie-player src="assets/lottie/laptop.lottie" background="transparent" speed="1" loop autoplay></dotlottie-player></div>
+            <div class="manuscript-lottie" data-lottie="laptop" aria-hidden="true"></div>
             <div class="manuscript-step-body">
               <h3>Số hóa, phát hành điện tử</h3>
               <p>Chuyển đổi ebook, audio book và nội dung số đa nền tảng.</p>
             </div>
           </article>
           <article class="manuscript-step glass-surface">
-            <div class="manuscript-lottie" aria-hidden="true"><dotlottie-player src="assets/lottie/journalist.lottie" background="transparent" speed="1" loop autoplay></dotlottie-player></div>
+            <div class="manuscript-lottie" data-lottie="journalist" aria-hidden="true"></div>
             <div class="manuscript-step-body">
               <h3>Kết nối phát hành</h3>
               <p>Định hướng kênh phân phối phù hợp để tác phẩm tiếp cận độc giả.</p>
@@ -319,6 +318,8 @@
   </footer>
 
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="assets/js/lottie.min.js"></script>
+  <script src="assets/js/lottie-data.js"></script>
   <script src="assets/js/main.js"></script>
 </body>
 </html>
